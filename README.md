@@ -57,5 +57,3 @@ If you finish the base game, try adding these:
 **You cannot test this on a computer emulator!** Since computer monitors don't have accelerometers, you will need to plug in a real physical phone to test your "Gravity Engine."
 
 **Good luck, Dev! Time to get rolling.**
-
----
